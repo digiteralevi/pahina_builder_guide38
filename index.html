@@ -227,6 +227,7 @@ td.pb-n{font:500 13.5px ui-monospace,SFMono-Regular,Menlo,monospace;white-space:
 .vg-thumb:hover .vg-play{transform:scale(1.08);background:var(--acc)}
 .vg-play svg{width:20px;height:20px;fill:#fff;margin-left:3px}
 .vg-badge{position:absolute;left:12px;bottom:10px;z-index:1;font:800 11px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#fff;opacity:.9}
+.vg-len{position:absolute;right:10px;bottom:9px;z-index:1;font:700 12px Inter,sans-serif;font-variant-numeric:tabular-nums;color:#fff;background:rgba(8,9,14,.72);padding:2px 7px;border-radius:6px}
 .vg-done{position:absolute;right:10px;top:10px;z-index:1;display:none;align-items:center;gap:5px;font:700 11.5px Inter,sans-serif;color:#fff;background:rgba(47,182,115,.92);padding:4px 9px;border-radius:999px}
 .vg-card.watched .vg-done{display:inline-flex}
 .vg-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
@@ -2068,21 +2069,21 @@ My job is to make the page as clear and convincing as possible and make sure eve
 
 <script>
 /* ===== Video guides =====
-   To add a video: copy one entry below, change the YouTube id, title, text and keywords.
+   To add a video: copy one entry below, change the YouTube id, length, title, text and keywords.
    "chapter" is the id of the guide chapter it belongs to. To also show it inside a chapter,
    put <div class="vg-slot" data-v="YOUTUBE_ID"></div> in that chapter. */
 var VIDEOS = [
-  { id: 'ld8YPhlSnSk', lesson: 1,
+  { id: 'ld8YPhlSnSk', lesson: 1, length: '7:01',
     title: 'Pahina Builder Suite Tutorial: Introduction & Complete Interface Overview',
     desc: 'Start here. Meet the Pahina Builder Suite and get a full tour of the screen, so you know where everything is before you build.',
     tags: ['Start here', 'Interface'], chapter: 'tour', chapterName: 'Chapter 5 · A quick tour of the screen',
     keywords: 'introduction intro overview interface screen tour dashboard sidebar menu layout navigation start beginner basics getting started first time how it works suite tools features' },
-  { id: 'tp_Zb3ZgFY8', lesson: 2,
+  { id: 'tp_Zb3ZgFY8', lesson: 2, length: '33:01',
     title: 'Pahina Connect Explained: Connect Your Entire Pahina Builder Suite with One Setup',
     desc: 'See how Pahina Connect links Pahina Book, Orders + Stock and Pahina AI in one setup, with one login for all your tools.',
     tags: ['Suite', 'Setup'], chapter: 'suite', chapterName: 'Chapter 24 · Suite tools',
     keywords: 'pahina connect connection setup one-time supabase database engine login owner account integrate integration link tools book booking orders stock inventory pahina ai chatbot bot suite' },
-  { id: 'uTFTlNctbXM', lesson: 3,
+  { id: 'uTFTlNctbXM', lesson: 3, length: '19:18',
     title: 'Pahina Store Setup: Build Your Own Online Store with Automatic Checkout (Full Tutorial)',
     desc: 'Build your own online store with automatic checkout, step by step, from setup to your first order.',
     tags: ['Suite', 'Store', 'Checkout'], chapter: 'store-video', chapterName: 'Chapter 24 · Pahina Store',
@@ -2101,7 +2102,7 @@ var VIDEOS = [
     var kw = 'video tutorial watch lesson ' + v.title + ' ' + v.tags.join(' ') + ' ' + v.keywords;
     return '<article class="vg-card' + (watched[v.id] ? ' watched' : '') + '" data-vid="' + v.id + '">' +
       '<button type="button" class="vg-thumb" data-play="' + v.id + '" style="background-image:url(' + thumb(v) + ')" aria-label="Play video: ' + esc(v.title) + '">' + PLAY +
-      '<span class="vg-badge">Lesson ' + pad(v.lesson) + '</span><span class="vg-done">Watched</span></button>' +
+      '<span class="vg-badge">Lesson ' + pad(v.lesson) + '</span>' + (v.length ? '<span class="vg-len">' + v.length + '</span>' : '') + '<span class="vg-done">Watched</span></button>' +
       '<div class="vg-body">' + (inline ? '<span class="vg-k">Watch the video</span>' : '') +
       '<h4>' + esc(v.title) + '</h4><p>' + esc(v.desc) + '</p>' +
       '<div class="vg-tags">' + v.tags.map(function (t) { return '<span>' + esc(t) + '</span>'; }).join('') + '</div>' +
