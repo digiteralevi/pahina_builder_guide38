@@ -2168,6 +2168,8 @@ var VIDEOS = [
     return dimmed;
   };
   $('#vgCount').textContent = list.length + ' videos';
+  // new search: jump to the top so the first results (videos first) are in view
+  var qi = $('#q'), qt; if (qi) qi.addEventListener('input', function () { clearTimeout(qt); qt = setTimeout(function () { if (qi.value.trim()) scrollTo({ top: 0 }); }, 260); });
 })();
 </script>
 
