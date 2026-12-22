@@ -1,0 +1,15 @@
+{
+  // Pahina Builder Master Guide on Cloudflare Workers (static files, Free plan; worker.js only runs for the video file).
+  // Custom domain is added in the Cloudflare dashboard (Settings, Domains & Routes).
+  "name": "pahina-builder-guide",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none",
+    "binding": "ASSETS",
+    // Only the video goes through worker.js (Safari needs 206 range answers to play it). Everything else is a plain static file.
+    "run_worker_first": ["/import-your-answers.mp4"]
+  }
+}

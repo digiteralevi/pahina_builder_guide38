@@ -1,0 +1,11 @@
+# Not uploaded to Cloudflare.
+.git
+.github
+.gitignore
+.wrangler
+.dev.vars
+node_modules
+README.md
+wrangler.jsonc
+.assetsignore
+worker.js
