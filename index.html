@@ -659,6 +659,37 @@ html.pahina-dark #pahina-bg{--pahina-ov:linear-gradient(rgba(7,10,22,.80),rgba(7
 <p class="sub">Website not online yet? Do <a href="#publish">Chapter 19</a> first.</p>
 </section>
 
+<section id="q-prices-stock-phone" data-title="Change prices and stock from your phone">
+<h2><span class="n">Q20</span>Change prices and stock from your phone</h2>
+<span class="kw">change price stock sold out out of stock products and stock owner login owner view pin google sheet stock tab live menu ubos na palitan presyo baguhin presyo price update without generating again</span>
+<div class="vg-slot" data-v="20-prices-stock-phone"></div>
+<ol class="steps">
+<li>First, copy the <b>newest Google Sheet script</b> and deploy a <b>new version</b> (see <a href="#q-update-script-same-url">the script update guide</a> or <a href="#sheet">Chapter 20</a>).</li>
+<li>Open your website, scroll down and tap <b>Owner login</b>.</li>
+<li>Type your <b>Owner PIN</b>.</li>
+<li>Tap <b>Products and stock</b>.</li>
+<li>First time only: tap <b>Add my products</b>. Every item on your page goes into your list.</li>
+<li>Type the new <b>price</b>, then tap <b>Save</b>.</li>
+<li>Out of an item? Tap <b>Sold out</b>.</li>
+<li>Your website shows it <b>within a minute</b>. Sold out items can't be ordered.</li>
+</ol>
+<p class="sub">You can also type it in the <b>Stock</b> tab of your Google Sheet: <b>qty</b> 0 = sold out, empty qty = no limit, empty <b>price</b> = the price on the page.</p>
+</section>
+
+<section id="q-ai-screenshot" data-title="Show the AI a screenshot">
+<h2><span class="n">Q21</span>Show the AI a screenshot</h2>
+<span class="kw">screenshot ai assistant attach picture paste image ctrl v paperclip show the part change this part larawan litrato ipakita sa ai screenshot ai chat</span>
+<div class="vg-slot" data-v="21-ai-screenshot"></div>
+<ol class="steps">
+<li>Take a <b>screenshot</b> of the part you want to change.</li>
+<li>In Pahina, open the <b>AI Assistant</b>.</li>
+<li>Tap the <b>paperclip</b> and choose your screenshot. Or paste it with <b>Ctrl + V</b>.</li>
+<li>Type what to change, then tap <b>send</b>.</li>
+<li>The AI changes <b>that part only</b>. Not right? Tap <b>Undo this change</b>.</li>
+</ol>
+<p class="sub">Gemini reads the screenshot, so add your <b>Gemini API key</b> first.</p>
+</section>
+
 <!-- ===================================================== PART 1 -->
 <div class="part">Part 1 · Getting started</div>
 
@@ -2696,7 +2727,17 @@ var VIDEOS = [
     title: "Use your own domain (yourbusiness.com)",
     desc: "Connect the domain you bought to your website on Vercel.",
     tags: ["Publish"], chapter: 'q-connect-your-own-domain', chapterName: "Quick guide Q19",
-    keywords: "custom domain own domain connect domain dns records a record cname vercel godaddy namecheap hostinger yourbusiness.com sariling domain ikabit custom domain" }
+    keywords: "custom domain own domain connect domain dns records a record cname vercel godaddy namecheap hostinger yourbusiness.com sariling domain ikabit custom domain" },
+  { id: 'zA0yjvumAXo', key: '20-prices-stock-phone', lesson: 23, length: '0:43',
+    title: "Change prices and stock from your phone",
+    desc: "Change a price or mark an item sold out in Owner View. Your website updates within a minute.",
+    tags: ["Google Sheet", "Owner View"], chapter: 'q-prices-stock-phone', chapterName: "Quick guide Q20",
+    keywords: "change price stock sold out out of stock products and stock owner login owner view pin google sheet stock tab live menu ubos na palitan presyo" },
+  { id: 'YLAsNlPXmXg', key: '21-ai-screenshot', lesson: 24, length: '0:27',
+    title: "Show the AI a screenshot",
+    desc: "Attach or paste a screenshot in the AI Assistant so it changes the exact part you mean.",
+    tags: ["AI Assistant"], chapter: 'q-ai-screenshot', chapterName: "Quick guide Q21",
+    keywords: "screenshot ai assistant attach picture paste image ctrl v paperclip change this part larawan ipakita sa ai" }
 ];
 VIDEOS = VIDEOS.filter(function (v) { return v.id; });
 (function () {
