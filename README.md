@@ -8,6 +8,7 @@ Pahina Builder Master Guide (static page).
 - Cloudflare deploys from Git by itself after every push.
 
 ## Ink + Marigold (since Dec 25, 2026, Levi's brand colors for every Pahina app)
-- Dark ink (#0F1115, #14171D, #1B1F27), paper (#F6F6F4) and one marigold accent (#F0BE4A; #7A5200 for marigold text on white). Text on marigold is ink, never white.
+- Dark ink (#101216; panels #191C21), paper (#F5F5F3) and one marigold accent (#F5A70A; #8A5300 for marigold text on white). Text on marigold is ink #14171C, never white. Same colors as Pahina Academy.
+- Dark is the default everywhere, with a light switch that remembers the choice. Never follow the device setting by default.
 - Never add purple, violet, indigo, glow gradients or sparkle icons. Colors picked by the owner or saved by users are not changed.
 
